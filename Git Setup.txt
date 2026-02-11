@@ -3,6 +3,25 @@
 git config --global user. name "anujagnihotry"
 git config --global user. email "anujagnihotry@gmail.com"
 git config --global color.ui auto
+
+
 Mandatory Commands:
 » git init
 » git remote add origin https://github.com/anujagnihotry/python-learning.git (http path)
+
+Pull req 
+git pull origin main
+
+push files and changes
+git add . 
+git status
+git commit -m "commit message"
+git push or git push --set-upstream origin main
+
+
+create a new branc 
+
+git checkout -b "Branch_Name" 
+git status
+git add
+git commit -b "commit Message"
